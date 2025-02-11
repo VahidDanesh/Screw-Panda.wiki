@@ -34,6 +34,11 @@ To install the Robotics Toolbox for Python, follow these steps:
    ```bash
    pip install numpy==1.26.4
    ```
+### Problem: Resolved Links for `package://` URIs Issue:
+Urchin may require resolving `package://` URIs for meshes, but ROS libraries needed for this are not available via PyPI.
+Fix:
+A possible solution is to support resolving `package://` URIs via the following commit:
 
+[mmatl/urdfpy#50af0e1](https://github.com/mmatl/urdfpy/pull/2/commits/50af0e135aeea2db619ee96ea917e6147cff31e1)
 ---
 
