@@ -25,7 +25,7 @@ To install the Robotics Toolbox for Python, follow these steps:
   - `ImportError: numpy.core.multiarray failed to import`
   - `AttributeError: _ARRAY_API not found`
 
-**Quick Fix:**
+**Fast Fix:**
 1. Uninstall the incorrect `numpy` version:
    ```bash
    pip uninstall numpy
