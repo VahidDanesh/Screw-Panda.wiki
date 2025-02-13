@@ -59,3 +59,24 @@ To install the Robotics Toolbox for Python, follow these steps:
    pip uninstall websockets
    pip install websockets==13.1
    ```
+
+### Problem: Not Resolved Package Error in Pylance for Editable Install
+
+**Issue:**
+
+- This is a common issue when using packages installed directly from GitHub (or non-PyPI sources) in VS Code with Pylance. 
+
+**Fast Fix:**
+
+- Add following to the `setting.json`:
+
+```bash
+    "python.analysis.extraPaths": [
+        "/home/vahid/Downloads/robotics-toolbox-python",
+        "/home/vahid/Downloads/robotics-toolbox-python/roboticstoolbox",
+        "/home/vahid/Downloads/swift",
+        "/home/vahid/Downloads/spatialmath-python",
+        "/home/vahid/Downloads/spa",
+        "/home/vahid/Downloads/spatialgeometry",
+    ]
+```
