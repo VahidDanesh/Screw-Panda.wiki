@@ -68,15 +68,12 @@ To install the Robotics Toolbox for Python, follow these steps:
 
 **Fast Fix:**
 
-- Add following to the `setting.json`:
+- Add the path to the `your-package` source directory to `python.analysis.extraPaths` in `setting.json`:
 
 ```bash
     "python.analysis.extraPaths": [
-        "/home/vahid/Downloads/robotics-toolbox-python",
-        "/home/vahid/Downloads/robotics-toolbox-python/roboticstoolbox",
-        "/home/vahid/Downloads/swift",
-        "/home/vahid/Downloads/spatialmath-python",
-        "/home/vahid/Downloads/spa",
-        "/home/vahid/Downloads/spatialgeometry",
+        "path/to/package/robotics-toolbox-python",
+        "path/to/package/swift"
+
     ]
 ```
